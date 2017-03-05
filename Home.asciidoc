@@ -1,0 +1,14 @@
+= Swift Start
+
+== Group Members
+
+David Joseph (14CO115)
+Prajwal Kailas (14CO132)
+Anirudh Sriram (14CO203)
+
+== Week 1
+
+* Created GitHub repository for implementing swift start in ns3.
+* Forked ns-3-dev-git repository.
+* Began reading "A Swift Start for TCP"
+
