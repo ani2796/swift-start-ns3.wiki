@@ -12,3 +12,19 @@ Anirudh Sriram (14CO203)
 * Forked ns-3-dev-git repository.
 * Began reading "A Swift Start for TCP"
 
+== Week 2
+
+* Began going through the ns-3 tutorial
+* Cleared doubts regarding "A Swift Start for TCP"
+
+== Week 3
+
+* Created a sub class of TCP NewReno.
+* Added variables.
+* Added and overrode functions.
+
+== Week 4
+
+* Implemented the algorithm.
+* Changed the wscript.
+* Ran the TCP test suite.
